@@ -1,4 +1,4 @@
-// Eye rendering ported from "Watching" by JIN2 (@jin_22ee), 2026. Used with permission.
+// Eye rendering ported from "Watching" by JIN2 (@jin_22ee), 2026.
 // https://github.com/JIN2-ASCII/-JIN2-ASCII/tree/main/WATCHING
 // Changed: TypeScript/canvas port, one eye per project, cursor gaze, scope tint, no flicker or glitch, closed eyes.
 import { useLayoutEffect, useRef } from 'react';

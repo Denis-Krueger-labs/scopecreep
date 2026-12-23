@@ -73,7 +73,7 @@ export default function App() {
           {ready ? <><Void projects={projects} /><Prompt /></> : <div className="void-space" />}
         </Terminal>
       )}
-      <footer>Eyes adapted from <a href="https://github.com/JIN2-ASCII/-JIN2-ASCII/tree/main/WATCHING">Watching by JIN2 (@jin_22ee)</a>, used with permission.</footer>
+      <footer>Eyes adapted from <a href="https://github.com/JIN2-ASCII/-JIN2-ASCII/tree/main/WATCHING">Watching by JIN2. (@jin_22ee)</a></footer>
     </main>
   );
 }
