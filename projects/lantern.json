@@ -1,0 +1,23 @@
+{
+  "id": "lantern",
+  "name": "LANTERN",
+  "status": "active",
+  "description": "Moth-themed university web security learning platform",
+  "originalObjective": "Create a web security learning environment for university beginners.",
+  "currentObjective": "Develop a themed educational platform with clear learning progression, interactive visualizations and structured exercises for students.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "statusLabel": "WIP",
+  "parts": [
+    "HTTP Theater",
+    "Mothilda",
+    "Mof Research Journal",
+    "MOF-01 / The Missing Moth",
+    "MOF challenge tiers"
+  ],
+  "backlog": [],
+  "scopeNote": "An introductory HTTP/web fundamentals module and a small set of exercises.",
+  "growth": "HTTP Theater, Mothilda, MOF-01 and The Missing Moth, challenge tiers, Mof Research Journal, and a broader narrative learning experience. These are features and concepts, not independently active projects.",
+  "estimate": 9
+}

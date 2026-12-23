@@ -1,0 +1,17 @@
+{
+  "id": "24-days-of-mofmas",
+  "name": "24 Days of MOFMAS",
+  "description": "Offline, downloadable CTF advent calendar with a narrative set in Lumen Hollow, local flag verification, hints and educational writeups.",
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "originalObjective": "Create 24 independently solvable offline CTF challenges for a festive advent calendar.",
+  "currentObjective": "Plan an English-first, downloadable educational event for Christmas 2027, with optional German support and a connected moth-themed story.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "backlog": [],
+  "parts": [],
+  "scopeNote": "24 self-contained challenges, local flag verification, two hints per challenge, educational writeups and no accounts or hosted infrastructure.",
+  "growth": "The Great Lamp Incident narrative, Lumen Hollow, characters Mof/B1T/W1CK, physical floppy edition with downloadable disk image, the optional noncompetitive Day 25 epilogue and collectible story structure.",
+  "estimate": 9
+}

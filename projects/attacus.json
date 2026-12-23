@@ -1,0 +1,20 @@
+{
+  "id": "attacus",
+  "name": "ATTACUS",
+  "description": "Governed, evidence-driven university security testing research framework",
+  "originalObjective": "Evaluate evidence-driven security-testing decisions in a controlled university research setting.",
+  "currentObjective": "Compare governed planning approaches using repeatable experiments, consistent evaluation budgets, retained evidence, deterministic authorization, human approval and documented research outcomes.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "active",
+  "statusLabel": "WIP",
+  "parts": [
+    "Operation Moth Swarm",
+    "ATTACUS Benchmark"
+  ],
+  "backlog": [],
+  "scopeNote": "Research question, bounded experiment, evidence collection, candidate evaluation and operator oversight.",
+  "growth": "Comparative planning, normalization and replay of research evidence, a benchmark suite, reproducibility metrics, and monitoring of long-running research experiments. Additional proposals remain backlog rather than commitments.",
+  "estimate": 8
+}

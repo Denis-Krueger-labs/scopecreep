@@ -1,0 +1,18 @@
+{
+  "id": "mori-lamp",
+  "name": "MORI-LAMP",
+  "status": "active",
+  "description": "Local-first Listing Analysis and Matching Pipeline for evidence-backed career and job application management.",
+  "originalObjective": "Build an evidence-first internship and job application pipeline that never invents qualifications.",
+  "currentObjective": "Maintain a local-first listing analysis and matching pipeline that compares requirements with verified candidate evidence, highlights gaps and produces auditable structured outputs.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "statusLabel": "WIP",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Private evidence ledger, basic project/claim catalogue and candidate matching; original minimum was an evidence-backed application workflow.",
+  "growth": "Career Moth became MORI-LAMP; structured job and profile schemas, requirement classification, language-level matching, grounding checks, regression tests and a planned listing extractor. Historical evidence ledger and matching prototypes existed.",
+  "estimate": 6,
+  "link": "https://github.com/Denis-Krueger-labs/MORI-LAMP"
+}

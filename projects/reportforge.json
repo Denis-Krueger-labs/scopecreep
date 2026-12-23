@@ -1,0 +1,17 @@
+{
+  "id": "reportforge",
+  "name": "ReportForge",
+  "description": "Structured security assessment report generation",
+  "originalObjective": "Generate consistent, professional security assessment reports.",
+  "currentObjective": "Design a standalone reporting tool for structured findings and reusable report outputs.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Automated report generation; exact initial formats, inputs and required features not recovered.",
+  "growth": "No confirmed expansion recorded. Potential overlap with TeXploit and Juno reporting should be resolved rather than assumed.",
+  "estimate": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mofbox-community-homelab",
+  "name": "Mofbox Community Homelab",
+  "description": "Shared 42U rack and hosting infrastructure with Max and Kim",
+  "originalObjective": "Share server hardware and hosting with Max and Kim.",
+  "currentObjective": "Plan a shared 42U rack with reliable network, power, storage and self-hosted services for the group.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "active",
+  "statusLabel": "WIP",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Shared hardware, connectivity and hosting; exact original service list not recorded.",
+  "growth": "CTFd, Matrix, Nextcloud, business Nextcloud, CI runners, reverse proxy, authentication, backup infrastructure, AD/reversing practice labs and monitoring. PV/UPS/generator and enterprise network discussions expanded the infrastructure design.",
+  "estimate": 9
+}

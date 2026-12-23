@@ -1,0 +1,14 @@
+{
+  "id": "llm-prompt-injection-research",
+  "name": "LLM Prompt Injection Research",
+  "description": "Research paper on LLM security boundaries and defenses",
+  "originalObjective": "Not written down yet.",
+  "currentObjective": "Not written down yet.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "completed",
+  "statusLabel": "Completed",
+  "parts": [],
+  "backlog": []
+}

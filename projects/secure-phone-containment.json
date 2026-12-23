@@ -1,0 +1,17 @@
+{
+  "id": "secure-phone-containment",
+  "name": "Secure Phone Containment",
+  "description": "Isolated smartphone research environment concept",
+  "originalObjective": "Explore an isolated smartphone environment for security research.",
+  "currentObjective": "Keep the concept in the backlog until boundaries, threat model and intended users are clarified.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Isolation and controlled research use; exact minimum hardware/software not recorded.",
+  "growth": "No confirmed added scope.",
+  "estimate": null
+}

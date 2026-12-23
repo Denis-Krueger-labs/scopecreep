@@ -1,0 +1,17 @@
+{
+  "id": "decup-chat",
+  "name": "Decup Chat",
+  "description": "Decentralized encrypted messaging concept. Includes the serverless browser-to-browser chat idea.",
+  "originalObjective": "Explore direct, decentralized private messaging.",
+  "currentObjective": "Consider a lightweight encrypted peer-to-peer messaging concept, potentially browser-to-browser without storing messages on a central server.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Simple direct communication and invitation exchange.",
+  "growth": "WebRTC/static frontend concept, signed identities, contact verification, offline delivery and group messaging were discussed; several of those ideas may conflict with a minimal serverless design and are not commitments.",
+  "estimate": 6
+}

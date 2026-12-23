@@ -1,0 +1,14 @@
+{
+  "id": "mfind",
+  "name": "mfind",
+  "status": "completed",
+  "description": "Unix find reimplementation in C (university group project).",
+  "originalObjective": "Not written down yet.",
+  "currentObjective": "Not written down yet.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "statusLabel": "Completed",
+  "parts": [],
+  "backlog": []
+}

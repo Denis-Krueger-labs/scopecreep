@@ -1,0 +1,17 @@
+{
+  "id": "travel-tracker",
+  "name": "Travel Tracker",
+  "description": "Travel tracking application / Base44 prototype",
+  "originalObjective": "Track personal travel in an application.",
+  "currentObjective": "Maintain or evaluate the previously planned travel-management prototype.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "unsorted",
+  "statusLabel": "WIP / Completed",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Product structure and workflows translated into a Base44 prototype; exact initial feature list not recovered.",
+  "growth": "No specific added features confirmed. The prototype exists, but its final completion status is ambiguous.",
+  "estimate": null
+}

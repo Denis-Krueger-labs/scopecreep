@@ -1,0 +1,29 @@
+{
+  "id": "scope-creep",
+  "name": "Scope Creep",
+  "status": "active",
+  "description": "Project registry, scope creep risk calculator and project graveyard (scopecreep.mofbox.dev)",
+  "originalObjective": "Make a small humorous site that assesses scope creep risk.",
+  "currentObjective": "Maintain a project registry at scopecreep.mofbox.dev that records objectives, features, history, status and changes in scope.",
+  "historyTracked": true,
+  "initialScope": [
+    "Void with ASCII eyes",
+    "Project detail view",
+    "JSON project data",
+    "Scope Creep Index"
+  ],
+  "events": [
+    {
+      "date": "2026-12-23",
+      "type": "feature",
+      "title": "Graveyard list",
+      "reason": "The registry has an abandoned project, so it needs a grave."
+    }
+  ],
+  "statusLabel": "WIP",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A short risk questionnaire and a score, with a simple interface.",
+  "growth": "Project creation and feature expansion buttons, graveyard, persistent history, project status taxonomy, parent-child relationships and registry import. This project became its own example of scope creep.",
+  "estimate": 9
+}

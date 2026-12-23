@@ -1,0 +1,20 @@
+{
+  "id": "mori-ai",
+  "name": "MORI AI",
+  "description": "Local AI companion, security knowledge assistant and server monitoring",
+  "originalObjective": "Create a local AI companion for security learning and documentation.",
+  "currentObjective": "Explore a locally controlled assistant and homelab companion for grounded answers, monitoring, alerts and read-only research assistance.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [
+    "MORI Home Core",
+    "MORI Homelab Monitor"
+  ],
+  "backlog": [],
+  "scopeNote": "A local model/prompt interface and documentation-grounded assistance; original boundaries reconstructed.",
+  "growth": "ASCII Eyes, a dedicated home inference core, Telegram research monitor, cute server-monitoring cat and notifications. Shared identity across devices was discussed.",
+  "estimate": 10
+}

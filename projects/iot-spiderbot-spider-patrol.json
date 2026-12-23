@@ -1,0 +1,17 @@
+{
+  "id": "iot-spiderbot-spider-patrol",
+  "name": "IoT Spiderbot / Spider Patrol",
+  "description": "Raspberry Pi-based spider robot for security research",
+  "originalObjective": "Build a small Raspberry Pi-based spider robot for security research.",
+  "currentObjective": "Keep an experimental mobile robotics and wireless observation platform in the backlog.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A Raspberry Pi robot, basic movement and safe wireless observation/detection in a controlled environment.",
+  "growth": "Combining embedded robotics with wireless telemetry and observation research; exact added hardware and completed features are not documented.",
+  "estimate": 7
+}

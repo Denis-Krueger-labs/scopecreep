@@ -1,0 +1,18 @@
+{
+  "id": "personal-homelab",
+  "name": "Personal Homelab",
+  "description": "Proxmox and self-hosted services / security lab",
+  "originalObjective": "Create a small personal virtualization and security practice environment.",
+  "currentObjective": "Operate and expand a self-hosted Proxmox environment with multiple service and security workloads.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "active",
+  "statusLabel": "Operational / Expanding",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Small-scale virtualization and basic lab workloads, later a prototype for larger infrastructure.",
+  "growth": "AD lab, segmentation, backups, monitoring, remote access, services and reproducible VM templates; storage grew to 2 TB. Larger shared rack is tracked separately.",
+  "estimate": 10,
+  "link": "https://github.com/Denis-Krueger-labs/home-lab"
+}

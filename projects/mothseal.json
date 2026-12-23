@@ -1,0 +1,19 @@
+{
+  "id": "mothseal",
+  "name": "MOTHSEAL",
+  "description": "Digital document signing with cryptographically bound moth-themed visual fingerprints",
+  "originalObjective": "Develop a visually distinctive, cryptographically verifiable document seal.",
+  "currentObjective": "Explore a client-side document-signing and verification application with independently verifiable bundles and a deterministic moth-shaped visual fingerprint.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "unsorted",
+  "statusLabel": "WIP / Backlog",
+  "parts": [
+    "QR-MOF"
+  ],
+  "backlog": [],
+  "scopeNote": "Initial design: digital signing and independent verification, with a document-specific visual identity.",
+  "growth": "QR-MOF, custom visual variations, scannable moth-themed QR prototypes and downloadable signed bundles; real binding to signed documents remained future work in the recovered prototype history.",
+  "estimate": 7
+}

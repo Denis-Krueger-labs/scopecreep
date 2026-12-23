@@ -1,0 +1,17 @@
+{
+  "id": "vogeler-elektroanlagen",
+  "name": "Vogeler Elektroanlagen",
+  "description": "Client website",
+  "originalObjective": "Redesign the client's electrical-services website.",
+  "currentObjective": "Maintain the delivered site in accordance with client requirements and agreed content.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "maintenance",
+  "statusLabel": "Maintenance",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A professional company website with core service, company and contact information.",
+  "growth": "Additional visual directions, responsive layouts, dark/light concepts, content and team-image revisions, and later SEO review. Client choices and maintenance remain separate from speculative enhancements.",
+  "estimate": 6
+}

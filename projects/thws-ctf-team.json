@@ -1,0 +1,17 @@
+{
+  "id": "thws-ctf-team",
+  "name": "THWS CTF Team",
+  "description": "University CTF community and training infrastructure",
+  "originalObjective": "Build a university community for CTF learning and regular practice.",
+  "currentObjective": "Keep team infrastructure and training planning in the backlog while supporting the existing community.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Community organization, weekly sessions and training access.",
+  "growth": "Potential shared challenge hosting and team infrastructure; no confirmed scope expansion of this project itself.",
+  "estimate": null
+}

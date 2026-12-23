@@ -1,0 +1,18 @@
+{
+  "id": "security-writeups",
+  "name": "Security Writeups",
+  "description": "CTF and security documentation platform",
+  "originalObjective": "Publish personal CTF and security learning documentation.",
+  "currentObjective": "Maintain an organized collection of technical writeups and lessons learned.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "maintenance",
+  "statusLabel": "Maintenance",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A writeup site/repository for completed challenges and learning notes.",
+  "growth": "Additional writeups and documentation polish are expected maintenance; no distinct out-of-scope change documented.",
+  "estimate": null,
+  "link": "https://github.com/Denis-Krueger-labs/writeups"
+}

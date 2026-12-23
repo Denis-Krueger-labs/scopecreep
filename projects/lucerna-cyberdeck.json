@@ -1,0 +1,19 @@
+{
+  "id": "lucerna-cyberdeck",
+  "name": "LUCERNA Cyberdeck",
+  "description": "Custom portable Linux field terminal with local AI and embedded diagnostics",
+  "originalObjective": "Build a portable Linux field terminal for homelab access, learning and hardware experimentation.",
+  "currentObjective": "Plan a custom rugged cyberdeck with portable power, local AI access, networking and embedded diagnostics.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [
+    "MORI Field Terminal VQ-01"
+  ],
+  "backlog": [],
+  "scopeNote": "A small Linux device, display, keyboard, portable power and terminal access.",
+  "growth": "Dual displays, local/remote MORI inference, custom enclosure, detachable accessories, embedded interfaces and a shift toward a headless TUI. VQ-01 is a related design concept.",
+  "estimate": 9
+}

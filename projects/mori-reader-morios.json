@@ -1,0 +1,22 @@
+{
+  "id": "mori-reader-morios",
+  "name": "MORI Reader / MoriOS",
+  "description": "Custom e-ink reader firmware, theming and hardware experiments",
+  "originalObjective": "Customize e-reader firmware and make a personalized reading experience.",
+  "currentObjective": "Maintain a CrossPoint-based e-reader customization that Jessy is currently happy with, with optional firmware, interface and hardware experiments.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "active",
+  "statusLabel": "WIP",
+  "parts": [
+    "E-reader gothic UI",
+    "E-reader NFC experiments",
+    "E-reader charging/display stand"
+  ],
+  "backlog": [],
+  "scopeNote": "Firmware fork, reader functionality and customized visual theme.",
+  "growth": "Gothic interface and sleep screens, NFC exploration and a proposed charging/display stand with lighting. Hardware ideas are not confirmed as built.",
+  "estimate": 7,
+  "link": "https://github.com/Denis-Krueger-labs/mori-reader"
+}

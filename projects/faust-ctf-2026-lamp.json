@@ -1,0 +1,14 @@
+{
+  "id": "faust-ctf-2026-lamp",
+  "name": "FAUST CTF 2026 — LAMP",
+  "description": "CTF security research and writeup",
+  "originalObjective": "Not written down yet.",
+  "currentObjective": "Not written down yet.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "completed",
+  "statusLabel": "Completed",
+  "parts": [],
+  "backlog": []
+}

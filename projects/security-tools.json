@@ -1,0 +1,20 @@
+{
+  "id": "security-tools",
+  "name": "Security Tools",
+  "status": "maintenance",
+  "description": "Collection of smaller security utilities",
+  "originalObjective": "Collect small useful security utilities and repeatable helpers.",
+  "currentObjective": "Maintain a personal repository of utilities that reduce repetitive work.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "statusLabel": "Maintenance",
+  "parts": [
+    "MORI Helper"
+  ],
+  "backlog": [],
+  "scopeNote": "A collection of small scripts and helpers.",
+  "growth": "MORI Helper and recurring utility experiments broadened the collection; a complete feature history is not available.",
+  "estimate": 5,
+  "link": "https://github.com/Denis-Krueger-labs/security-tools"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "operation-nightfall",
+  "name": "Operation NIGHTFALL",
+  "description": "Beginner-friendly FIW CTF event",
+  "originalObjective": "Organize an accessible university CTF event.",
+  "currentObjective": "Plan an FIW event with beginner-friendly challenges and higher-difficulty options after LANTERN.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A small event, venue and a balanced challenge selection.",
+  "growth": "Pizza, event logistics and challenge tiers were discussed; no evidence that these exceeded the original event scope.",
+  "estimate": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "road-to-cwes",
+  "name": "Road to CWES",
+  "status": "abandoned",
+  "description": "Documented security learning journey",
+  "originalObjective": "Document the path toward CWES and associated security learning.",
+  "currentObjective": "Preserve historical learning notes; project abandoned and not to be restarted automatically.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "statusLabel": "Abandoned",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A learning log and training track, not a claim of certification completion.",
+  "growth": "No confirmed software scope expansion. Other certification goals are separate learning plans.",
+  "estimate": null,
+  "link": "https://github.com/Denis-Krueger-labs/Road-To-CWES"
+}

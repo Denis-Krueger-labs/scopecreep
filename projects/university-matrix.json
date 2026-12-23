@@ -1,0 +1,17 @@
+{
+  "id": "university-matrix",
+  "name": "University Matrix",
+  "description": "Proposed self-hosted university communication platform",
+  "originalObjective": "Provide a university-hosted communication alternative for student groups.",
+  "currentObjective": "Explore a self-hosted, privacy-conscious university communication service with stakeholder agreement.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A local Matrix homeserver and community messaging; separate from personal Matrix hosting.",
+  "growth": "Federation, account administration, university integration and discussion of institutional policy were considered. Implementation and institutional approval are not confirmed.",
+  "estimate": 6
+}

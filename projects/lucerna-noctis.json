@@ -1,0 +1,17 @@
+{
+  "id": "lucerna-noctis",
+  "name": "Lucerna Noctis",
+  "description": "Personal customized NixOS configuration",
+  "originalObjective": "Build a personal customized NixOS environment.",
+  "currentObjective": "Maintain the working configuration and eventually deploy it on the laptop.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "active",
+  "statusLabel": "Working / Pending rollout",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A usable personal NixOS configuration; precise original module list not recovered.",
+  "growth": "Personal customization and pending laptop rollout are known; no verified additions beyond the original baseline.",
+  "estimate": null
+}

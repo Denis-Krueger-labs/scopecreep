@@ -1,0 +1,18 @@
+{
+  "id": "personal-portfolio",
+  "name": "Personal Portfolio",
+  "description": "Professional portfolio website",
+  "originalObjective": "Create a site presenting professional skills and projects.",
+  "currentObjective": "Maintain an evidence-based professional portfolio with selected research, project summaries and links.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "maintenance",
+  "statusLabel": "Maintenance",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A personal profile and project listing.",
+  "growth": "Featured flagship research, homelab engineering logs, categorized project archive and ongoing portfolio refreshes; no exact original feature count.",
+  "estimate": 5,
+  "link": "https://github.com/Denis-Krueger-labs/Portfolio"
+}

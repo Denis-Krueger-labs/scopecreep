@@ -1,0 +1,17 @@
+{
+  "id": "cheat-sheets",
+  "name": "CHEAT-SHEETS",
+  "description": "Personal security knowledge base",
+  "originalObjective": "Keep a personal reference repository for security learning and methodology.",
+  "currentObjective": "Maintain accessible notes and references for authorized educational work.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "maintenance",
+  "statusLabel": "Maintenance",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A personal cheatsheet collection.",
+  "growth": "Additional topics or maintenance are normal content updates; no specific scope expansion confirmed.",
+  "estimate": null
+}

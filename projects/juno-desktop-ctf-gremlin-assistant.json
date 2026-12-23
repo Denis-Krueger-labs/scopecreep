@@ -1,0 +1,17 @@
+{
+  "id": "juno-desktop-ctf-gremlin-assistant",
+  "name": "Juno Desktop / CTF Gremlin Assistant",
+  "description": "Desktop pet, CTF learning assistant, CLI and reporting",
+  "originalObjective": "Create a small desktop learning companion for CTF practice.",
+  "currentObjective": "Plan a Windows-first assistant combining guided learning, a CLI, local session context, a playful desktop pet and structured reporting.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Python core, API integration, simple CLI, hints and animated companion; no autonomous testing or command execution in the MVP.",
+  "growth": "Desktop overlay/tray interface, reporting templates, session recap, future read-only integrations and a possible Linux version. Later distro ideas are not MVP requirements.",
+  "estimate": 7
+}

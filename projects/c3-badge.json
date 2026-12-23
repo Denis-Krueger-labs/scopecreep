@@ -1,0 +1,17 @@
+{
+  "id": "c3-badge",
+  "name": "C3 Badge",
+  "description": "Custom electronic conference badge",
+  "originalObjective": "Design a custom electronic badge for a future Chaos Communication Congress.",
+  "currentObjective": "Keep a conference badge design in the 2027 backlog.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "backlog",
+  "statusLabel": "Backlog",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "Electronic badge concept; architecture and exact features not recovered.",
+  "growth": "No recorded scope expansion.",
+  "estimate": null
+}

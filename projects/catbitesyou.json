@@ -1,0 +1,17 @@
+{
+  "id": "catbitesyou",
+  "name": "CatBitesYou",
+  "description": "Website with diary entries, film lists and special content",
+  "originalObjective": "Create a personal content website.",
+  "currentObjective": "Maintain a site for diary entries, film lists and special content.",
+  "historyTracked": false,
+  "initialScope": [],
+  "events": [],
+  "status": "maintenance",
+  "statusLabel": "Maintenance",
+  "parts": [],
+  "backlog": [],
+  "scopeNote": "A personal content site; exact original content and feature requirements not recovered.",
+  "growth": "Diary, film-list and special-content layout fixtures are documented; it is unclear whether these were additions or original requirements.",
+  "estimate": null
+}
