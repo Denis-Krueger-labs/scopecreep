@@ -4,7 +4,7 @@
   "status": "maintenance",
   "description": "Pixel-art moth gacha, real species, rarity tiers, moth facts and IT security facts",
   "originalObjective": "Deliver a cute moth-themed page with randomly selected facts.",
-  "currentObjective": "Maintain the deployed moth collection game at oracle.mofbox.dev.",
+  "currentObjective": "Maintain a cozy, interactive pixel-art mothkeeper's cottage with educational discoveries and environmental storytelling.",
   "historyTracked": false,
   "initialScope": [],
   "events": [
@@ -13,6 +13,42 @@
       "type": "feature",
       "title": "Interactive pixel-art window",
       "reason": "The moths needed a window to fly through."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Mothkeeper's Cottage",
+      "reason": "The window looked lonely and needed walls."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Dynamic moth ecosystem",
+      "reason": "The moffs deserve to fly freely."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Environmental interface",
+      "reason": "Buttons ruined the cottage atmosphere."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Resident lantern moth",
+      "reason": "lamp = friend"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Sleeping cottage cat",
+      "reason": "Someone needed to watch over the moffs."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Interior decoration",
+      "reason": "The cottage needed to feel inhabited."
     }
   ],
   "statusLabel": "Maintenance",
