@@ -1,14 +1,21 @@
 {
   "id": "mof-oracle",
   "name": "MOF Oracle",
-  "status": "active",
+  "status": "maintenance",
   "description": "Pixel-art moth gacha, real species, rarity tiers, moth facts and IT security facts",
   "originalObjective": "Deliver a cute moth-themed page with randomly selected facts.",
-  "currentObjective": "Create a responsive, deployable React/TypeScript moth collection and fact experience with accurate real species, rarity tiers and toggleable moth/IT-security facts.",
+  "currentObjective": "Maintain the deployed moth collection game at oracle.mofbox.dev.",
   "historyTracked": false,
   "initialScope": [],
-  "events": [],
-  "statusLabel": "WIP",
+  "events": [
+    {
+      "date": "2026-12-24",
+      "type": "feature",
+      "title": "Interactive pixel-art window",
+      "reason": "The moths needed a window to fly through."
+    }
+  ],
+  "statusLabel": "Maintenance",
   "parts": [],
   "backlog": [],
   "scopeNote": "Display random moth facts in a small page.",
