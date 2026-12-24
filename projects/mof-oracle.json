@@ -56,5 +56,5 @@
   "backlog": [],
   "scopeNote": "Display random moth facts in a small page.",
   "growth": "Five random facts per load, gacha probabilities, ultra-rare and legendary tiers, species-accurate pixel art, rare nerdy facts and responsive desktop/mobile layouts. React/Vite conversion was completed; hosting remains WIP.",
-  "estimate": 8
+  "estimate": 10
 }
